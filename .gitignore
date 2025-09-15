@@ -1,0 +1,33 @@
+# General
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# React
+build/
+
+# Python
+*.pyc
+*.pyo
+__pycache__/
+.env
+
+# Azure Functions
+.venv/
+local.settings.json
+.vscode/
+
+# IDE
+*.swp
+
+# MacOS
+.Trashes
+
+# Operating System Files
+.Spotlight-V100
+.TemporaryItems
+.fseventsd

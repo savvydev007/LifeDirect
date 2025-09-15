@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 128 128" id="mail-box">
+  <path stroke="#000" stroke-width="4" d="M10 54C10 40.1929 21.1929 29 35 29H93C106.807 29 118 40.1929 118 54V83C118 86.866 114.866 90 111 90H17C13.134 90 10 86.866 10 83V54Z"></path>
+  <path stroke="#000" stroke-width="4" d="M10 54C10 40.1929 21.1929 29 35 29H38C51.8071 29 63 40.1929 63 54V90H17C13.134 90 10 86.866 10 83V54Z"></path>
+  <path stroke="#000" stroke-linecap="round" stroke-width="4" d="M78 42V17C78 14.2386 80.2386 12 83 12H96M63 90L63 110C63 112.761 65.2386 115 68 115L73 115C75.7614 115 78 112.761 78 110L78 91M26 78H48"></path>
+</svg>
